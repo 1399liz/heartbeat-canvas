@@ -1,0 +1,7 @@
+{
+  "name": "Heartbeat Canvas",
+  "description": "A webcam-interactive particle simulation forming a heart shape that reacts to motion.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
